@@ -17,7 +17,7 @@ GMDN data and descriptions: http://hdl.handle.net/10091/0002001448
 ### tmss
 - temperature.py: Download ERA5 and GDAS temperatures on pressure levels and extract them at the 1 deg grid points nearest to given locations.
   - Libraries: cdsapi, fire, numpy, pandas, pygrib, requests.
-- tmss.py: Calculate the mass-weighted mean temperature (T_MSS) from the CSV files of temperature.py.
+- tmss.py: Calculate the mass-weighted temperature (T_MSS) from the CSV files of temperature.py, for correcting the temperature effect on muon count rates (see [de Mendonça et al., 2016](https://doi.org/10.3847/0004-637X/830/2/88)).
   - Libraries: fire, numpy, pandas.
 ### GEO_to_GSE_demo.ipynb
   Demonstration to convert spherical harmonics from the GEO to the GSE coordinate system.
