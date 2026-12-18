@@ -26,7 +26,7 @@ GMDN data and descriptions: http://hdl.handle.net/10091/0002001448
 
 ### tmss
 
-#### 1. Setup
+##### 1. Setup
 
 ```bash
 pip install "cdsapi>=0.7.7" pygrib pandas requests fire
@@ -35,7 +35,7 @@ cd tmss
 
 ERA5 also needs a [Climate Data Store (CDS)](https://cds.climate.copernicus.eu/) API key in `~/.cdsapirc` and the dataset licence accepted on the CDS website. GDAS needs no key.
 
-#### 2. Get temperatures
+##### 2. Get temperatures
 
 Give the data source (`era5` or `gdas`), the start and end dates (UTC, end included), and one or more points as `--NAME=LAT,LON`:
 
@@ -52,7 +52,7 @@ Options:
 
 The downloaded global files are large (ERA5: about 600 MB per month if 6-hourly; GDAS: 20-40 MB per file, one file per time step). They are kept in `era5_files/` and `gdas_files/` and reused in later runs, also for other points.
 
-#### 3. Calculate T_MSS
+##### 3. Calculate T_MSS
 
 ```bash
 python tmss.py era5_6h_tokyo_36.0_140.0_2005-01-01_2005-01-31.csv
