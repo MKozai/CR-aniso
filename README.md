@@ -89,3 +89,10 @@ They use the following third-party libraries with individual licenses:
 - [Requests](https://github.com/psf/requests) (Apache 2.0)
 
 Please refer to each library's repository for license details.
+
+### Data used by tmss
+
+ERA5 and GDAS data are not included in this repository, and the MIT License above does not apply to them. Please follow the license and citation rules on each dataset page:
+
+- ERA5: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels
+- GDAS (NCEP FNL, distributed by NCAR): https://doi.org/10.5065/D6M043C6
