@@ -8,19 +8,19 @@ Programs to analyze cosmic-ray anisotropies and density mainly observed by the G
 GMDN data and descriptions: http://hdl.handle.net/10091/0002001448
 
 ## Contents
-- my_modules
-  - spherical_harmonics.py: Functions handling anisotropy in spherical harmonics.
-    - Libraries: fire, numpy, pandarallel, pandas, pyshtools, pyspedas, pytplot, scipy.
-    - geo_to_gse(): Convert spherical harmonics from the geocentric (GEO) coordinate system to the Geocentric Solar Ecliptic (GSE) coordinate system.
-  - gmdn.py: Functions to handle GMDN data in  NASA's CDF format in the remote repository. This will be integrated into IUGONET and its SPEDAS plugin in the near future.
-  - utils.py: Utilities used by some programs above.
-- tmss
-  - temperature.py: Download ERA5 and GDAS temperatures on pressure levels and extract them at the 1 deg grid points nearest to given locations.
-    - Libraries: cdsapi, fire, numpy, pandas, pygrib, requests.
-  - tmss.py: Calculate the mass-weighted mean temperature (T_MSS) from the CSV files of temperature.py.
-    - Libraries: fire, numpy, pandas.
-- GEO_to_GSE_demo.ipynb: Demonstration to convert spherical harmonics from the GEO to the GSE coordinate system.
-- SPEDAS_demo.ipynb: Demonstration to use GMDN data in CDF and SPEDAS by gmdn.py.
+### my_modules
+- spherical_harmonics.py: Functions handling anisotropy in spherical harmonics.
+  - Libraries: fire, numpy, pandarallel, pandas, pyshtools, pyspedas, pytplot, scipy.
+  - geo_to_gse(): Convert spherical harmonics from the geocentric (GEO) coordinate system to the Geocentric Solar Ecliptic (GSE) coordinate system.
+- gmdn.py: Functions to handle GMDN data in  NASA's CDF format in the remote repository. This will be integrated into IUGONET and its SPEDAS plugin in the near future.
+- utils.py: Utilities used by some programs above.
+### tmss
+- temperature.py: Download ERA5 and GDAS temperatures on pressure levels and extract them at the 1 deg grid points nearest to given locations.
+  - Libraries: cdsapi, fire, numpy, pandas, pygrib, requests.
+- tmss.py: Calculate the mass-weighted mean temperature (T_MSS) from the CSV files of temperature.py.
+  - Libraries: fire, numpy, pandas.
+### GEO_to_GSE_demo.ipynb: Demonstration to convert spherical harmonics from the GEO to the GSE coordinate system.
+### SPEDAS_demo.ipynb: Demonstration to use GMDN data in CDF and SPEDAS by gmdn.py.
 
 ## How to use
 
