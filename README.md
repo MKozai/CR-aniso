@@ -19,8 +19,10 @@ GMDN data and descriptions: http://hdl.handle.net/10091/0002001448
   - Libraries: cdsapi, fire, numpy, pandas, pygrib, requests.
 - tmss.py: Calculate the mass-weighted mean temperature (T_MSS) from the CSV files of temperature.py.
   - Libraries: fire, numpy, pandas.
-### GEO_to_GSE_demo.ipynb: Demonstration to convert spherical harmonics from the GEO to the GSE coordinate system.
-### SPEDAS_demo.ipynb: Demonstration to use GMDN data in CDF and SPEDAS by gmdn.py.
+### GEO_to_GSE_demo.ipynb
+  Demonstration to convert spherical harmonics from the GEO to the GSE coordinate system.
+### SPEDAS_demo.ipynb
+  Demonstration to use GMDN data in CDF and SPEDAS by gmdn.py.
 
 ## How to use
 
