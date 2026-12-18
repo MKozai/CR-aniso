@@ -32,7 +32,6 @@ GMDN data and descriptions: http://hdl.handle.net/10091/0002001448
 
    ```bash
    pip install "cdsapi>=0.7.7" pygrib pandas requests fire
-   cd tmss
    ```
 
    ERA5 also needs a [Climate Data Store (CDS)](https://cds.climate.copernicus.eu/) API key in `~/.cdsapirc` and the dataset licence accepted on the CDS website. GDAS needs no key.
